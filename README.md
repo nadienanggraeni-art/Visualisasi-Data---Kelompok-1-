@@ -29,10 +29,15 @@ Penelitian ini merujuk pada **Tujuan 4 Sustainable Development Goals (SDGs 4): P
 Dosen Pengampu: Lutfiah Maharani Siniwi, S.Stat., M.Stat.
 
 | No. | Nama Anggota | NIM | Peran & Kontribusi |
+
 | 1 | Muhammad Nizar Aflah | `K1D025007` | Menyusun kesimpulan & saran, membuat slide presentasi dan infografis, serta mengunggah file infografis. |
+
 | 2 | Rosa Alifah | `K1D025028` | Menyusun tinjauan pustaka, menyusun kode R, serta mengunggah file laporan akhir. |
+
 | 3 | Akhdan Zaky Aqilla | `K1D025034` | Menyusun bab pendahuluan, menyusun kode R, serta mengunggah file `README.md`. |
+
 | 4 | Naila Putri Ardianti | `K1D025089` | Menyusun metodologi, hasil & pembahasan, serta mengunggah dataset. |
+
 | 5 | Nadien Dwi Anggraeni | `K1D025098` | Menyusun dan mengunggah file kode R. |
 
 *(Catatan: Sesuaikan penamaan file di bawah ini dengan nama file aktual di repositori GitHub).*
