@@ -44,14 +44,15 @@ Dosen Pengampu: Lutfiah Maharani Siniwi, S.Stat., M.Stat.
 
 ---
 
-#Struktur Repositori
+## Struktur Repositori
 
+```text
 Visualisasi-Data---Kelompok-1-/
 ├── data/
-│   └── Dataset_Pendidikan_Provinsi_2025.xlsx   # Dataset indikator HLS, RLS, dan APS 38 provinsi (BPS 2025)
+│   └── Dataset_Pendidikan_Provinsi_2025.xlsx
 ├── script/
-│   └── analisis_visualisasi_pendidikan.R       # Kode R pembersihan data, uji statistik, dan visualisasi
+│   └── analisis_visualisasi_pendidikan.R
 ├── output/
-│   ├── Laporan_Akhir_Project_Visdat.pdf        # Dokumen laporan lengkap proyek
-│   └── Infografis_Kesenjangan_Pendidikan.png   # Poster infografis hasil visualisasi
-└── README.md                                   # Dokumentasi utama repositori
+│   ├── Laporan_Akhir_Project_Visdat.pdf
+│   └── Infografis_Kesenjangan_Pendidikan.png
+└── README.md
