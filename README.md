@@ -15,7 +15,7 @@ Melalui pemrograman R (`ggplot2`, `sf`, `geodata`) dan analisis statistik (stati
 
 ---
 
-## 🎯 Tujuan SDGs yang Dipilih
+#Tujuan SDGs yang Dipilih
 
 Penelitian ini merujuk pada **Tujuan 4 Sustainable Development Goals (SDGs 4): Pendidikan Berkualitas (*Quality Education*)**, yaitu menjamin kualitas pendidikan yang inklusif dan merata serta mempromosikan kesempatan belajar sepanjang hayat bagi semua pada tahun 2030. Keterkaitan indikator proyek dengan target spesifik SDGs 4 meliputi:
 
