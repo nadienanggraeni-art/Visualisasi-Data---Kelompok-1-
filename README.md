@@ -51,7 +51,7 @@ Visualisasi-Data---Kelompok-1-/
 ├── data/
 │   └── Dataset_Pendidikan_Provinsi_2025.xlsx
 ├── script/
-│   └── analisis_visualisasi_pendidikan.R
+│   └── projek visdat.R
 ├── output/
 │   ├── Laporan_Akhir_Project_Visdat.pdf
 │   └── Infografis_Kesenjangan_Pendidikan.png
