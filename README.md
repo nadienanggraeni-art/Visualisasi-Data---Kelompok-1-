@@ -40,7 +40,6 @@ Dosen Pengampu: Lutfiah Maharani Siniwi, S.Stat., M.Stat.
 
 | 5 | Nadien Dwi Anggraeni | `K1D025098` | Menyusun dan mengunggah file kode R. |
 
-*(Catatan: Sesuaikan penamaan file di bawah ini dengan nama file aktual di repositori GitHub).*
 
 ---
 
